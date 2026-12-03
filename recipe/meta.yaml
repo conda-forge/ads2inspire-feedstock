@@ -1,17 +1,17 @@
 {% set name = "ads2inspire" %}
-{% set version = "0.3.1" %}
+{% set version = "0.4.0" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 5ebfe4b692ff57d32f3756bf9350416bfab9e56f707e098877d895e752c47cfb
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
+  sha256: e956c97d1f0ac73adeb1845eb74292fbb1f81d250a5be2aa14c1a95233732099
 
 build:
   noarch: python
-  number: 1
+  number: 0
   entry_points:
     - ads2inspire = ads2inspire.cli:ads2inspire
   script: {{ PYTHON }} -m pip install . -vv
